@@ -45,7 +45,7 @@ svg,img{display:block}
 .header-inner{height:var(--bar-h);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
 .logo{display:flex;align-items:center;width:3.55rem;height:2.75rem;color:#fff}
 .logo svg{width:100%;height:100%}
-nav,.actions,.header-actions,.button,.location,.toggle-all,.employer,.block-head,.project-title,.connect,footer,.contact-mail,.sample-meta{display:flex;align-items:center}
+nav,.actions,.header-actions,.button,.location,.toggle-all,.employer,.block-head,.project-title,.connect,footer,.contact-mail{display:flex;align-items:center}
 nav{gap:clamp(1.7rem,3.1vw,3.2rem);font-size:.9375rem;line-height:1.4;font-weight:450;letter-spacing:-.02em}
 nav a{color:#a7a7a7;position:relative;transition:color .22s;padding:.8rem 0}
 nav a:hover,nav a[aria-current]{color:#fff}
@@ -142,8 +142,12 @@ h4{font-size:1.32rem;letter-spacing:-.024em;margin-bottom:.85rem}
 .bar strong{font-weight:500;font-variant-numeric:tabular-nums;color:white}
 .bar span,.bar i{display:block;height:.42rem;border-radius:1rem;background:#303030}
 .bar i{background:#ececec}
-.note-body .caption,.sample-meta{font-size:.89rem;color:var(--dim)}
-.sample-meta{gap:.6em;margin-bottom:1.2rem}
+.note-body .caption{font-size:.89rem;color:var(--dim)}
+#sample h4{font-size:1.1rem;line-height:1.45;padding-bottom:1rem;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+#sample h4 span{font-size:1rem;font-weight:400;color:var(--muted);margin-right:.22em}
+#sample p{line-height:1.55;color:#c8c8c8}
+#sample a{color:var(--fg);text-decoration:underline;text-decoration-color:#727272;text-underline-offset:.2em;overflow-wrap:anywhere}
+#sample a:hover,#sample a:focus-visible{text-decoration-color:currentColor}
 .connect{gap:2rem}
 .connect p{margin-top:1rem;font-size:1.13rem;color:var(--muted);letter-spacing:-.02em}
 footer{border-top:1px solid var(--line);gap:1.15rem;color:var(--dim);font-size:.91rem;line-height:1.5;padding:1.65rem 0 2.55rem}
@@ -677,12 +681,14 @@ details[open] .reference-logo img,summary:hover .reference-logo img,summary:focu
             <p class="caption">Each bar shows how often I used either approach. I handpicked 23 similar companies that didn’t reply, so I’d be careful drawing conclusions from this sample.</p>
           </div>
           <div id="sample" class="note-body" hidden>
-            <div class="sample-meta"><svg class="icon" aria-hidden="true"><use href="#email"/></svg> Example for a home services startup</div>
-            <h4>Selling to homeowners</h4>
-            <p>Hey,</p>
-            <p>I saw you’re bringing your window cleaning service to Vaughan. I spent a summer knocking on doors there for College Pro. We did over $30K in sales, including $15K from new customers.</p>
-            <p>Are you adding anyone to the sales team before the summer rush? I’d love to talk.</p>
-            <p>Daniel</p>
+            <h4><span>Subject:</span> willing to drop out to join [Company]</h4>
+            <p>Hi [First name],</p>
+            <p>My name's Daniel. I recently worked as a Growth Intern at <a href="https://maveai.co/" target="_blank" rel="noopener noreferrer">Mave</a>, I've done $30K in direct outbound (emails &amp; cold calls), and built an <a href="https://bibikdaniel-droid.github.io/strivo/" target="_blank" rel="noopener noreferrer">AI agent manager</a>.</p>
+            <p>I want to help [Company] grow because I noticed [named actor + concrete event], with every [affected group] potentially [outcome that needs sales]. I know you may not be hiring right now, but I'm willing to work 997 and I will not waste your time.</p>
+            <p>p.s. If you still don't believe me, I'm willing to do any deliverables to prove I can do the work, or a trial where I can work for free.</p>
+            <p>Would you have 15 minutes this week?</p>
+            <p>Daniel Bibik<br>
+              <a href="https://www.linkedin.com/in/danielbibik/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/danielbibik/</a></p>
           </div>
         </div>
       </div>
